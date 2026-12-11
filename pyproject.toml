@@ -59,7 +59,7 @@ training = [
     "protobuf>=4.25",
 ]
 training-apple = [
-    "mlx>=0.14",
+    "mlx>=0.32.5",
     "mlx-lm>=0.14",
 ]
 dev = [
