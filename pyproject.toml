@@ -68,7 +68,7 @@ dev = [
     "pytest-mock>=3.14",
     "respx>=0.21",
     "ruff>=0.17.6",
-    "mypy>=1.10",
+    "mypy>=2.5.0",
 ]
 
 [project.scripts]
